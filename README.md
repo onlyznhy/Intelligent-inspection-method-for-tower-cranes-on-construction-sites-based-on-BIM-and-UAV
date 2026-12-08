@@ -2,9 +2,11 @@
 
 TY research group from SZU
 
-This release provides training images associated with the following journal article. Only the train folder is included. For validation and test data, please contact us.
+This release provides test images associated with the following journal article. Training and validation data will be shared via Baidu Netdisk.
 
 Paper: Coming soon
+
+Baidu Netdisk link: Coming soon
 
 Video demonstration: First-person and third-person views of our UAV-based intelligent tower crane inspection.
 
