@@ -1,1 +1,5 @@
-Test images are available in test/. Training and validation folders are reserved for future uploads.
+Training images: train/ (4,750 images)
+
+Validation images: val/ (250 images)
+
+Test images: test/ (680 images)
